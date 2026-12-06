@@ -1,0 +1,6 @@
+{
+  "name": "인하크루 (InhaCrew)",
+  "description": "인하공업전문대학 재학생 전용 대외활동·공모전 팀원 매칭 및 포트폴리오 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
